@@ -43,11 +43,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/hgmlcybbubypbrlcpqaq.supabase.co.ico",
     "slug": "prod-supabase",
     "status": "up",
-    "uptime": "99.91%",
+    "uptime": "99.92%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "99.91%",
+    "uptimeMonth": "99.92%",
+    "uptimeYear": "99.92%",
     "time": 544,
     "timeDay": 625,
     "timeWeek": 562,
@@ -160,11 +160,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/status.flyio.net.ico",
     "slug": "upstream-flyio",
     "status": "degraded",
-    "uptime": "96.73%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "96.83%",
-    "uptimeMonth": "96.73%",
-    "uptimeYear": "96.73%",
+    "uptime": "96.27%",
+    "uptimeDay": "93.48%",
+    "uptimeWeek": "95.90%",
+    "uptimeMonth": "96.27%",
+    "uptimeYear": "96.27%",
     "time": 274,
     "timeDay": 197,
     "timeWeek": 264,
@@ -172,7 +172,8 @@
     "timeYear": 274,
     "dailyMinutesDown": {
       "2026-11-20": 333,
-      "2026-12-01": 320
+      "2026-12-01": 320,
+      "2026-12-02": 94
     }
   }
 ]
