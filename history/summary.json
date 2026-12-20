@@ -12,8 +12,8 @@
     "uptimeYear": "99.96%",
     "time": 439,
     "timeDay": 351,
-    "timeWeek": 426,
-    "timeMonth": 447,
+    "timeWeek": 404,
+    "timeMonth": 445,
     "timeYear": 439,
     "dailyMinutesDown": {
       "2026-11-18": 18
@@ -32,7 +32,7 @@
     "uptimeYear": "100.00%",
     "time": 380,
     "timeDay": 283,
-    "timeWeek": 399,
+    "timeWeek": 365,
     "timeMonth": 389,
     "timeYear": 380,
     "dailyMinutesDown": {}
@@ -50,8 +50,8 @@
     "uptimeYear": "99.96%",
     "time": 571,
     "timeDay": 745,
-    "timeWeek": 613,
-    "timeMonth": 590,
+    "timeWeek": 592,
+    "timeMonth": 591,
     "timeYear": 571,
     "dailyMinutesDown": {
       "2026-11-18": 17
@@ -70,8 +70,8 @@
     "uptimeYear": "99.96%",
     "time": 1142,
     "timeDay": 907,
-    "timeWeek": 1194,
-    "timeMonth": 1247,
+    "timeWeek": 1176,
+    "timeMonth": 1250,
     "timeYear": 1142,
     "dailyMinutesDown": {
       "2026-11-18": 17
@@ -90,7 +90,7 @@
     "uptimeYear": "100.00%",
     "time": 373,
     "timeDay": 292,
-    "timeWeek": 378,
+    "timeWeek": 336,
     "timeMonth": 377,
     "timeYear": 373,
     "dailyMinutesDown": {}
@@ -108,8 +108,8 @@
     "uptimeYear": "99.96%",
     "time": 637,
     "timeDay": 857,
-    "timeWeek": 648,
-    "timeMonth": 673,
+    "timeWeek": 628,
+    "timeMonth": 675,
     "timeYear": 637,
     "dailyMinutesDown": {
       "2026-11-18": 16
@@ -120,20 +120,21 @@
     "url": "https://www.vercel-status.com/api/v2/status.json",
     "icon": "https://icons.duckduckgo.com/ip3/www.vercel-status.com.ico",
     "slug": "upstream-vercel",
-    "status": "up",
-    "uptime": "99.16%",
-    "uptimeDay": "100.00%",
+    "status": "degraded",
+    "uptime": "99.17%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.16%",
-    "time": 188,
-    "timeDay": 74,
-    "timeWeek": 144,
-    "timeMonth": 226,
-    "timeYear": 188,
+    "uptimeYear": "99.17%",
+    "time": 184,
+    "timeDay": 49,
+    "timeWeek": 128,
+    "timeMonth": 222,
+    "timeYear": 184,
     "dailyMinutesDown": {
       "2026-11-19": 240,
-      "2026-11-18": 140
+      "2026-11-18": 140,
+      "2026-12-20": 0
     }
   },
   {
@@ -142,15 +143,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/status.supabase.com.ico",
     "slug": "upstream-supabase",
     "status": "up",
-    "uptime": "98.84%",
+    "uptime": "98.86%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "94.82%",
     "uptimeMonth": "98.81%",
-    "uptimeYear": "98.84%",
+    "uptimeYear": "98.86%",
     "time": 252,
     "timeDay": 216,
-    "timeWeek": 228,
-    "timeMonth": 250,
+    "timeWeek": 220,
+    "timeMonth": 246,
     "timeYear": 252,
     "dailyMinutesDown": {
       "2026-12-18": 427,
@@ -163,14 +164,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/status.flyio.net.ico",
     "slug": "upstream-flyio",
     "status": "up",
-    "uptime": "95.54%",
+    "uptime": "95.65%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.43%",
-    "uptimeYear": "95.54%",
+    "uptimeMonth": "95.81%",
+    "uptimeYear": "95.65%",
     "time": 292,
     "timeDay": 283,
-    "timeWeek": 332,
+    "timeWeek": 336,
     "timeMonth": 298,
     "timeYear": 292,
     "dailyMinutesDown": {
