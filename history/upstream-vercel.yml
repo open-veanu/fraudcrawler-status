@@ -1,7 +1,7 @@
 url: https://www.vercel-status.com/api/v2/status.json
-status: degraded
+status: up
 code: 200
-responseTime: 23
-lastUpdated: 2026-12-20T20:46:12.050Z
+responseTime: 168
+lastUpdated: 2026-12-20T23:53:14.675Z
 startTime: 2026-11-18T21:39:57.305Z
 generator: Upptime <https://github.com/upptime/upptime>
